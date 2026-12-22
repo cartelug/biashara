@@ -1,184 +1,506 @@
 {
  "checked": "2026-12-22",
- "clips": {
-  "gifts-tree": {
-   "title": "Christmas Gift and Neatly Wrapped Presents",
-   "link": "https://mixkit.co/free-stock-video/christmas-gift-and-neatly-wrapped-presents-101657/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "101657.mp4"
+ "new_videos": {
+  "note": "The six calm ads (…-video-9x16.mp4 and …-video-4x5.mp4), made with ads/clean/",
+  "clips": {
+   "101669": {
+    "title": "Gift Under The Christmas Tree",
+    "link": "https://mixkit.co/free-stock-video/gift-under-the-christmas-tree-101669/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "b-xmas"
+    ]
+   },
+   "101174": {
+    "title": "Mom and Daughter Celebrate Baking",
+    "link": "https://mixkit.co/free-stock-video/mom-and-daughter-celebrate-baking-101174/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "b-xmas"
+    ]
+   },
+   "101360": {
+    "title": "Girl Smiling as Mom Packs Backpack",
+    "link": "https://mixkit.co/free-stock-video/girl-smiling-as-mom-packs-backpack-101360/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "b-xmas"
+    ]
+   },
+   "101366": {
+    "title": "Mom Helping Daughter Get Ready for School",
+    "link": "https://mixkit.co/free-stock-video/mom-helping-daughter-get-ready-for-school-101366/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "b-xmas"
+    ]
+   },
+   "101367": {
+    "title": "Mom Getting Girl Ready for School",
+    "link": "https://mixkit.co/free-stock-video/mom-getting-girl-ready-for-school-101367/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "b-xmas"
+    ]
+   },
+   "100607": {
+    "title": "Christmas Gifts with Twinkling Lights",
+    "link": "https://mixkit.co/free-stock-video/christmas-gifts-with-twinkling-lights-100607/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p, tall",
+    "used_in": [
+     "b-box"
+    ]
+   },
+   "100322": {
+    "title": "Focused Woman In A Professional Setting",
+    "link": "https://mixkit.co/free-stock-video/focused-woman-in-a-professional-setting-100322/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "b-box"
+    ]
+   },
+   "42128": {
+    "title": "Parcel worker looking for an address",
+    "link": "https://mixkit.co/free-stock-video/parcel-worker-looking-for-an-address-42128/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "used_in": [
+     "b-box"
+    ]
+   },
+   "41174": {
+    "title": "Happy man texting on his smartphone",
+    "link": "https://mixkit.co/free-stock-video/happy-man-texting-on-his-smartphone-41174/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p, tall",
+    "used_in": [
+     "b-box"
+    ]
+   },
+   "4151": {
+    "title": "Fireworks in the sky",
+    "link": "https://mixkit.co/free-stock-video/fireworks-in-the-sky-4151/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "used_in": [
+     "b-ny",
+     "c-ny"
+    ]
+   },
+   "100700": {
+    "title": "Road through scenic wetlands at sunset",
+    "link": "https://mixkit.co/free-stock-video/road-through-scenic-wetlands-at-sunset-100700/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "b-ny"
+    ]
+   },
+   "4527": {
+    "title": "Father and son playing piggyback",
+    "link": "https://mixkit.co/free-stock-video/father-and-son-playing-piggyback-4527/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "used_in": [
+     "b-ny"
+    ]
+   },
+   "1817": {
+    "title": "Man introducing a new business project",
+    "link": "https://mixkit.co/free-stock-video/man-introducing-a-new-business-project-1817/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "used_in": [
+     "b-ny"
+    ]
+   },
+   "1818": {
+    "title": "A man texting with a smartphone",
+    "link": "https://mixkit.co/free-stock-video/a-man-texting-with-a-smartphone-1818/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "b-ny"
+    ]
+   },
+   "101657": {
+    "title": "Christmas Gift and Neatly Wrapped Presents",
+    "link": "https://mixkit.co/free-stock-video/christmas-gift-and-neatly-wrapped-presents-101657/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "c-xmas"
+    ]
+   },
+   "100228": {
+    "title": "Sunset Through A Car Side Mirror",
+    "link": "https://mixkit.co/free-stock-video/sunset-through-a-car-side-mirror-100228/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "c-xmas"
+    ]
+   },
+   "100621": {
+    "title": "Beautifully wrapped holiday gifts with golden ribbons and decorative lights",
+    "link": "https://mixkit.co/free-stock-video/beautifully-wrapped-holiday-gifts-with-golden-ribbons-and-decorative-lights-100621/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "c-box"
+    ]
+   },
+   "4632": {
+    "title": "Microphone in a party hall",
+    "link": "https://mixkit.co/free-stock-video/microphone-in-a-party-hall-4632/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "4K",
+    "used_in": [
+     "c-box"
+    ]
+   },
+   "4561": {
+    "title": "Father and son watching a movie",
+    "link": "https://mixkit.co/free-stock-video/father-and-son-watching-a-movie-4561/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "used_in": [
+     "c-ny"
+    ]
+   }
   },
-  "gifts": {
-   "title": "Gifts Underneath Christmas Tree",
-   "link": "https://mixkit.co/free-stock-video/gifts-underneath-christmas-tree-101668/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "101668.mp4"
+  "music": {
+   "b-xmas": {
+    "title": "Our Journey",
+    "by": "Michael Ramir C.",
+    "link": "https://mixkit.co/free-stock-music/download/1073/",
+    "licence": "Mixkit Stock Music Free License (musicFree): online only, not TV or radio",
+    "credit": "not needed",
+    "file": "1073.mp3"
+   },
+   "b-box": {
+    "title": "Wind Leaves",
+    "by": "Eugenio Mininni",
+    "link": "https://mixkit.co/free-stock-music/download/617/",
+    "licence": "Mixkit Stock Music Free License (musicFree): online only, not TV or radio",
+    "credit": "not needed",
+    "file": "617.mp3"
+   },
+   "b-ny": {
+    "title": "Discover",
+    "by": "Eugenio Mininni",
+    "link": "https://mixkit.co/free-stock-music/download/587/",
+    "licence": "Mixkit Stock Music Free License (musicFree): online only, not TV or radio",
+    "credit": "not needed",
+    "file": "587.mp3"
+   },
+   "c-xmas": {
+    "title": "My Christmas Prayer",
+    "by": "Michael Ramir C.",
+    "link": "https://mixkit.co/free-stock-music/download/912/",
+    "licence": "Mixkit Stock Music Free License (musicFree): online only, not TV or radio",
+    "credit": "not needed",
+    "file": "912.mp3"
+   },
+   "c-box": {
+    "title": "Curiosity",
+    "by": "Diego Nava",
+    "link": "https://mixkit.co/free-stock-music/download/480/",
+    "licence": "Mixkit Stock Music Free License (musicFree): online only, not TV or radio",
+    "credit": "not needed",
+    "file": "480.mp3"
+   },
+   "c-ny": {
+    "title": "Wedding Music",
+    "by": "Arulo",
+    "link": "https://mixkit.co/free-stock-music/download/272/",
+    "licence": "Mixkit Stock Music Free License (musicFree): online only, not TV or radio",
+    "credit": "not needed",
+    "file": "272.mp3"
+   }
   },
-  "baking": {
-   "title": "Showing Off Fresh Cookies",
-   "link": "https://mixkit.co/free-stock-video/showing-off-fresh-cookies-101179/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "101179.mp4"
-  },
-  "school-pack": {
-   "title": "Happy School Morning Packing Routine",
-   "link": "https://mixkit.co/free-stock-video/happy-school-morning-packing-routine-101361/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "101361.mp4"
-  },
-  "school-bag": {
-   "title": "Finishing Packing for School Together",
-   "link": "https://mixkit.co/free-stock-video/finishing-packing-for-school-together-101375/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "101375.mp4"
-  },
-  "school-hair": {
-   "title": "Mom Helping Daughter Get Ready for School",
-   "link": "https://mixkit.co/free-stock-video/mom-helping-daughter-get-ready-for-school-101366/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "101366.mp4"
-  },
-  "father-son": {
-   "title": "Father and son reading a book together",
-   "link": "https://mixkit.co/free-stock-video/father-and-son-reading-a-book-together-4542/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "4542.mp4"
-  },
-  "family-sofa": {
-   "title": "Mother with her happy daughters",
-   "link": "https://mixkit.co/free-stock-video/mother-with-her-happy-daughters-4549/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "4549.mp4"
-  },
-  "phone": {
-   "title": "Happy man texting on his smartphone",
-   "link": "https://mixkit.co/free-stock-video/happy-man-texting-on-his-smartphone-41174/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "41174.mp4"
-  },
-  "fireworks": {
-   "title": "Fireworks at night sky",
-   "link": "https://mixkit.co/free-stock-video/fireworks-at-night-sky-4064/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "4064.mp4"
-  },
-  "lock-night": {
-   "title": "Mugger opening the lock at night",
-   "link": "https://mixkit.co/free-stock-video/mugger-opening-the-lock-at-night-31380/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "31380.mp4"
-  },
-  "cctv": {
-   "title": "Two thieves recorded on a security camera",
-   "link": "https://mixkit.co/free-stock-video/two-thieves-recorded-on-a-security-camera-31372/",
-   "by": "Mixkit",
-   "licence": "Mixkit Stock Video Free License (videoFree)",
-   "credit": "not needed",
-   "size": "1080p",
-   "file": "31372.mp4"
-  },
-  "city": {
-   "title": "Mapera House Kampala | Iconic Landmark in Uganda's Capital",
-   "link": "https://www.youtube.com/watch?v=x70RsvT63vI",
-   "by": "Uganda Stock Footage Hub",
-   "licence": "YouTube licence: Creative Commons Attribution (reuse allowed). Description: free to use with attribution",
-   "credit": "Kampala video: Uganda Stock Footage Hub, CC BY (on screen and in the caption)",
-   "part": "28-36 s",
-   "file": "k_city.webm"
-  },
-  "dusk": {
-   "title": "Even If the Night Falls, You Can't Get Lost in Kampala - Just Find Mapera House!",
-   "link": "https://www.youtube.com/watch?v=0BgUB2F3CHw",
-   "by": "Uganda Stock Footage Hub",
-   "licence": "Description: free to use under Creative Commons with attribution to Uganda Stock Footage Hub",
-   "credit": "Kampala video: Uganda Stock Footage Hub, CC BY (on screen and in the caption)",
-   "part": "36-48 s",
-   "file": "k_dusk.webm"
-  },
-  "road": {
-   "title": "Drive Through Kampala - Wampewo Avenue | Free Stock Footage (4K)",
-   "link": "https://www.youtube.com/watch?v=LjU3Du1Og0E",
-   "by": "Uganda Stock Footage Hub",
-   "licence": "Description: free to use for commercials, reels and social media, attribution required",
-   "credit": "Kampala video: Uganda Stock Footage Hub, CC BY (on screen and in the caption)",
-   "part": "92-104 s",
-   "file": "k_road.webm"
+  "photos": {
+   "commissioning.jpg": {
+    "source": "Caretaker company profile",
+    "used_in": [
+     "c-box"
+    ]
+   },
+   "guard-class.jpg": {
+    "source": "Closer view of two-guards.jpg",
+    "used_in": [
+     "poster: seven-checks"
+    ]
+   },
+   "guards-radio.jpg": {
+    "source": "Caretaker company profile",
+    "used_in": [
+     "c-xmas",
+     "poster: how-we-watch"
+    ]
+   },
+   "officer.jpg": {
+    "source": "Caretaker company profile",
+    "used_in": [
+     "c-xmas",
+     "c-ny",
+     "poster: our-services"
+    ]
+   },
+   "team-advisers.jpg": {
+    "source": "Biashara website photo how-we-work.jpg; picture frame on the wall removed, people not changed",
+    "used_in": [
+     "poster: what-a-loan-costs"
+    ]
+   },
+   "team-all.jpg": {
+    "source": "Biashara website photo team-group.jpg; picture frames on the wall removed, people not changed",
+    "used_in": [
+     "poster: how-to-get-a-loan"
+    ]
+   },
+   "team-three.jpg": {
+    "source": "Biashara website photo colleagues-office.jpg",
+    "used_in": [
+     "poster: our-loans"
+    ]
+   },
+   "two-guards.jpg": {
+    "source": "Caretaker company profile",
+    "used_in": [
+     "c-box",
+     "c-ny"
+    ]
+   }
   }
  },
- "music": {
-  "b-xmas": {
-   "title": "Christmas in the Guetto",
-   "id": "899",
-   "link": "https://mixkit.co/free-stock-music/download/899/",
-   "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
-   "file": "899.audio"
+ "first_ads": {
+  "note": "The first six ads (…-ad-9x16.mp4 and …-ad-4x5.mp4), made with ads/",
+  "clips": {
+   "gifts-tree": {
+    "title": "Christmas Gift and Neatly Wrapped Presents",
+    "link": "https://mixkit.co/free-stock-video/christmas-gift-and-neatly-wrapped-presents-101657/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "101657.mp4"
+   },
+   "gifts": {
+    "title": "Gifts Underneath Christmas Tree",
+    "link": "https://mixkit.co/free-stock-video/gifts-underneath-christmas-tree-101668/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "101668.mp4"
+   },
+   "baking": {
+    "title": "Showing Off Fresh Cookies",
+    "link": "https://mixkit.co/free-stock-video/showing-off-fresh-cookies-101179/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "101179.mp4"
+   },
+   "school-pack": {
+    "title": "Happy School Morning Packing Routine",
+    "link": "https://mixkit.co/free-stock-video/happy-school-morning-packing-routine-101361/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "101361.mp4"
+   },
+   "school-bag": {
+    "title": "Finishing Packing for School Together",
+    "link": "https://mixkit.co/free-stock-video/finishing-packing-for-school-together-101375/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "101375.mp4"
+   },
+   "school-hair": {
+    "title": "Mom Helping Daughter Get Ready for School",
+    "link": "https://mixkit.co/free-stock-video/mom-helping-daughter-get-ready-for-school-101366/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "101366.mp4"
+   },
+   "father-son": {
+    "title": "Father and son reading a book together",
+    "link": "https://mixkit.co/free-stock-video/father-and-son-reading-a-book-together-4542/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "4542.mp4"
+   },
+   "family-sofa": {
+    "title": "Mother with her happy daughters",
+    "link": "https://mixkit.co/free-stock-video/mother-with-her-happy-daughters-4549/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "4549.mp4"
+   },
+   "phone": {
+    "title": "Happy man texting on his smartphone",
+    "link": "https://mixkit.co/free-stock-video/happy-man-texting-on-his-smartphone-41174/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "41174.mp4"
+   },
+   "fireworks": {
+    "title": "Fireworks at night sky",
+    "link": "https://mixkit.co/free-stock-video/fireworks-at-night-sky-4064/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "4064.mp4"
+   },
+   "lock-night": {
+    "title": "Mugger opening the lock at night",
+    "link": "https://mixkit.co/free-stock-video/mugger-opening-the-lock-at-night-31380/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "31380.mp4"
+   },
+   "cctv": {
+    "title": "Two thieves recorded on a security camera",
+    "link": "https://mixkit.co/free-stock-video/two-thieves-recorded-on-a-security-camera-31372/",
+    "by": "Mixkit",
+    "licence": "Mixkit Stock Video Free License (videoFree)",
+    "credit": "not needed",
+    "size": "1080p",
+    "file": "31372.mp4"
+   },
+   "city": {
+    "title": "Mapera House Kampala | Iconic Landmark in Uganda's Capital",
+    "link": "https://www.youtube.com/watch?v=x70RsvT63vI",
+    "by": "Uganda Stock Footage Hub",
+    "licence": "YouTube licence: Creative Commons Attribution (reuse allowed). Description: free to use with attribution",
+    "credit": "Kampala video: Uganda Stock Footage Hub, CC BY (on screen and in the caption)",
+    "part": "28-36 s",
+    "file": "k_city.webm"
+   },
+   "dusk": {
+    "title": "Even If the Night Falls, You Can't Get Lost in Kampala - Just Find Mapera House!",
+    "link": "https://www.youtube.com/watch?v=0BgUB2F3CHw",
+    "by": "Uganda Stock Footage Hub",
+    "licence": "Description: free to use under Creative Commons with attribution to Uganda Stock Footage Hub",
+    "credit": "Kampala video: Uganda Stock Footage Hub, CC BY (on screen and in the caption)",
+    "part": "36-48 s",
+    "file": "k_dusk.webm"
+   },
+   "road": {
+    "title": "Drive Through Kampala - Wampewo Avenue | Free Stock Footage (4K)",
+    "link": "https://www.youtube.com/watch?v=LjU3Du1Og0E",
+    "by": "Uganda Stock Footage Hub",
+    "licence": "Description: free to use for commercials, reels and social media, attribution required",
+    "credit": "Kampala video: Uganda Stock Footage Hub, CC BY (on screen and in the caption)",
+    "part": "92-104 s",
+    "file": "k_road.webm"
+   }
   },
-  "b-box": {
-   "title": "Tears of Joy",
-   "id": "839",
-   "link": "https://mixkit.co/free-stock-music/download/839/",
-   "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
-   "file": "839.audio"
-  },
-  "b-ny": {
-   "title": "Africa",
-   "id": "218",
-   "link": "https://mixkit.co/free-stock-music/download/218/",
-   "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
-   "file": "218.audio"
-  },
-  "c-xmas": {
-   "title": "Dreaming Big",
-   "id": "31",
-   "link": "https://mixkit.co/free-stock-music/download/31/",
-   "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
-   "file": "31.audio"
-  },
-  "c-box": {
-   "title": "Happy Times",
-   "id": "158",
-   "link": "https://mixkit.co/free-stock-music/download/158/",
-   "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
-   "file": "158.audio"
-  },
-  "c-ny": {
-   "title": "Driving Ambition",
-   "id": "32",
-   "link": "https://mixkit.co/free-stock-music/download/32/",
-   "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
-   "file": "32.audio"
+  "music": {
+   "b-xmas": {
+    "title": "Christmas in the Guetto",
+    "id": "899",
+    "link": "https://mixkit.co/free-stock-music/download/899/",
+    "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
+    "file": "899.audio"
+   },
+   "b-box": {
+    "title": "Tears of Joy",
+    "id": "839",
+    "link": "https://mixkit.co/free-stock-music/download/839/",
+    "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
+    "file": "839.audio"
+   },
+   "b-ny": {
+    "title": "Africa",
+    "id": "218",
+    "link": "https://mixkit.co/free-stock-music/download/218/",
+    "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
+    "file": "218.audio"
+   },
+   "c-xmas": {
+    "title": "Dreaming Big",
+    "id": "31",
+    "link": "https://mixkit.co/free-stock-music/download/31/",
+    "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
+    "file": "31.audio"
+   },
+   "c-box": {
+    "title": "Happy Times",
+    "id": "158",
+    "link": "https://mixkit.co/free-stock-music/download/158/",
+    "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
+    "file": "158.audio"
+   },
+   "c-ny": {
+    "title": "Driving Ambition",
+    "id": "32",
+    "link": "https://mixkit.co/free-stock-music/download/32/",
+    "licence": "Mixkit Stock Music Free License (musicFree). Online ads: yes. TV and radio: no.",
+    "file": "32.audio"
+   }
   }
  }
 }
