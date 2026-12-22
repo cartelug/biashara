@@ -18,7 +18,7 @@ const F={ // per shot: [lines], options. Times in seconds inside the shot
 'b-box':{sh:[2.6,2.8,4.4],off:215,day:[1,1,1],t:[[['Shutters down.'],{s:128,at:.7}],[['You earned it.'],{s:134,at:.25}],[['Happy','Boxing Day.'],{s:160,at:.5,p:'Rest well. The street will wait.'}]]},
 'b-ny':{sh:[3.0,2.8,4.4],off:230,day:[0,1,1],t:[[['Goodbye, 2026.'],{s:126,at:.3}],[['New morning.'],{s:140,at:.9}],[['Happy','New Year.'],{s:170,at:1.3,p:'What will you open this year?'}]]},
 'c-xmas':{sh:[3.4,3.2,3.8],off:[260,260,150],t:[[['The street','goes to sleep.'],{s:112,at:.5}],[['One light','stays on.'],{s:126,at:.8}],[['Silent night.','Kept that way.'],{s:112,at:.7,g:'Merry Christmas',low:1}]]},
-'c-box':{sh:[3.0,2.8,4.0],off:240,day:[1,1,1],t:[[['Boxes open.'],{s:132,at:.75}],[['Gates closed.'],{s:122,at:1.95}],[['Happy','Boxing Day.'],{s:130,at:.5,p:'Enjoy the day. We have the gate.'}]]},
+'c-box':{sh:[3.0,2.8,4.0],off:240,day:[1,1,1],t:[[['Boxes open.'],{s:132,at:1.2}],[['Gates closed.'],{s:122,at:1.95}],[['Happy','Boxing Day.'],{s:130,at:.5,p:'Enjoy the day. We have the gate.'}]]},
 'c-ny':{sh:[2.9,3.4,3.9],off:[270,110,400],t:[[['23:59'],{s:190,at:.15,until:2.28,then:'00:00'}],[['Happy','New Year.'],{s:140,at:.35}],[['Still on post.'],{s:118,at:.8,bottom:1,gold:1,p:'To our clients and our officers: thank you.'}]]}}[K];
 const cut=[0];F.sh.forEach(d=>cut.push(cut.at(-1)+d));const T3=cut[3];window.DUR=T3+2.8;
 const s=document.getElementById('s');s.style.height=H+'px';s.className=B;const top=f==='9x16'?190:84;

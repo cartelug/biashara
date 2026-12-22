@@ -22,6 +22,7 @@ if __name__ == '__main__':
                 p, g, l, f = WIDE[k]; cd.sensor_fit = 'HORIZONTAL'; GS.location = (14, 6.6, 8.6)
                 if k == 'c-box': tint(FOOT, False); [tint(x, False) for x in KIDS]; GUARD.rotation_euler.z = math.radians(-105)
             else: p, g, l, f, up = CAM[k]; cd.sensor_fit = 'VERTICAL'; g = (g[0], g[1], g[2] + (up if kind != 'tall' else 0)); GS.location = (14, 2.6, 10.4)
-            if k == 'c-ny' and kind != 'wide': [setattr(o.location, 'z', o.location.z - (9.5 if kind != 'feed' else 7.5)) for o, _, _ in FW]
+            if k == 'c-ny' and kind != 'wide': [setattr(o.location, 'z', o.location.z - {'tall': .6, 'feed': 1.2, 'square': 2}[kind]) for o, _, _ in FW]; nostr(-7.5, -4)
+            if k == 'b-xmas' and kind != 'wide': nostr(3, 6.5, 10)
             look(p, g, l, 1.4, f); GS.rotation_euler = (S.cam.location - GS.location).to_track_quat('-Y', 'Z').to_euler()
             C.scene.render.filepath = f'{od}/{n}.jpg'; bpy.ops.render.render(write_still=True); print('>>', n, flush=True)
