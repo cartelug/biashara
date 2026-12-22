@@ -28,7 +28,7 @@ RL = path_len(RP); RROAD = path_len(road) / RL
 BAUB = []
 for k in range(46):
     q = (k + .5) / 46 * .93; i = len(road) + len(join) + int(q * 360); x, y, z = RP[i]; c = k % 4
-    m = [mat('bw', '#fff8ec', .25, coat=.8), mat('bg', '#d9b05a', .18, 1), mat('bk', '#17181b', .15, coat=1), mat('bl', '#ffe1ab', .3, 0, 6, '#ffb95c')][c]; BAUB.append((q, ball([.15, .15, .13, .07][c] * (1.1 - .45 * q), (x, y, z - .17), m, None, 3)))
+    m = [mat('bw', '#fff8ec', .25, coat=.8), mat('bg', '#d9b05a', .18, 1), mat('bk', '#17181b', .15, coat=1), mat('bl', '#ffe1ab', .3, 0, 6, '#ffb95c')][c]; BAUB.append(((path_len(RP[:i + 1]) / RL - RROAD) / (1 - RROAD), ball([.15, .15, .13, .07][c] * (1.1 - .45 * q), (x, y, z - .17), m, None, 3)))
 def star3d(R0, m, loc):
     v = [(0, -.28 * R0, 0), (0, .28 * R0, 0)]; f = []
     for k in range(10): a = math.pi / 2 + k * math.pi / 5; r = R0 if k % 2 == 0 else R0 * .42; v.append((r * math.cos(a), 0, r * math.sin(a)))
@@ -95,7 +95,7 @@ def tint(o, v):
 def rope(p): # length drawn
     ROPE.hide_render = p <= 0; ROPE.data.bevel_factor_end = p
 def baubles(t): # t: helix progress
-    for q, o in BAUB: k = bk(cl((t - q - .02) / .07)); o.hide_render = k <= 0; o.scale = (max(k, .001),) * 3
+    for q, o in BAUB: k = bk(cl((t - q - .004) / .05)); o.hide_render = k <= 0; o.scale = (max(k, .001),) * 3
 def pfor(y): # rope parameter whose tip sits at this y on the road
     l = 0
     for a, b in zip(road, road[1:]):
