@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Archivo;src:url(/source/assets/fonts/archivo-wght.woff2);font-weight:100 900}
+@font-face{font-family:Serif4;src:url(/source/assets/fonts/sourceserif4-opsz.woff2);font-weight:200 900}
+@font-face{font-family:Saira;src:url(/source/assets/fonts/saira-latin-standard-normal.woff2);font-weight:100 900;font-stretch:50% 125%}
+*{margin:0;box-sizing:border-box}body{overflow:hidden;background:#000}#s{position:relative;width:1080px;overflow:hidden;font-family:Archivo;color:#fff}
+#bg{position:absolute;left:0;width:1080px;height:1920px}
+.t{position:absolute;left:76px;right:60px}.ln{display:block;overflow:hidden;white-space:nowrap;padding:.05em .1em .17em 0;margin-bottom:-.19em}.ln>span{display:inline-block}
+h1{font-weight:800;letter-spacing:-.045em;line-height:1}.c h1{font-family:Saira;font-weight:700;font-stretch:112%;letter-spacing:-.03em}
+.g{font-family:Saira;font-stretch:108%;font-weight:600;font-size:56px;margin-top:34px}.p{font-family:Serif4;font-size:45px;line-height:1.3;margin-top:28px;max-width:860px;text-wrap:balance}.c .p{font-family:Archivo;font-size:38px;margin-top:18px}
+.day{color:#18191c}.sh{text-shadow:0 2px 40px rgba(0,0,0,.45)}.gold{color:#e0c68a}.day .gold{color:#6d5520}.day .red{color:#a81f22}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:54px;text-align:center}
+.tile{background:#fff;border-radius:44px;padding:44px}.tile img{display:block;height:420px}.stack{height:480px}.tel{font-weight:800;font-size:92px;letter-spacing:-.03em}.c .tel{font-family:Saira;font-stretch:108%;font-weight:700;letter-spacing:-.01em}.l{font-size:42px;font-weight:550;margin-top:14px}
+#edge{position:absolute}
+</style><div id="s"></div><script type="module">
+const q=new URLSearchParams(location.search),K=q.get('k'),f=q.get('f'),B=K[0],H=f==='9x16'?1920:1350;
+const F={ // per shot: [lines], options. Times in seconds inside the shot
+'b-xmas':{sh:[1.8,3.4,4.6],off:300,t:[[['All year,'],{s:150}],[['you kept the','lights on.'],{s:138,at:.5}],[['Merry','Christmas.'],{s:176,at:1.7,p:'To every client, family and business: thank you.'}]]},
+'b-box':{sh:[2.6,2.8,4.4],off:215,day:[1,1,1],t:[[['Shutters down.'],{s:128,at:.7}],[['You earned it.'],{s:134,at:.25}],[['Happy','Boxing Day.'],{s:160,at:.5,p:'Rest well. The street will wait.'}]]},
+'b-ny':{sh:[3.0,2.8,4.4],off:230,day:[0,1,1],t:[[['Goodbye, 2026.'],{s:126,at:.3}],[['New morning.'],{s:140,at:.9}],[['Happy','New Year.'],{s:170,at:1.3,p:'What will you open this year?'}]]},
+'c-xmas':{sh:[3.4,3.2,3.8],off:260,t:[[['The street','goes to sleep.'],{s:112,at:.5}],[['One light','stays on.'],{s:126,at:.8}],[['Silent night.','Kept that way.'],{s:112,at:.7,g:'Merry Christmas',low:1}]]},
+'c-box':{sh:[3.0,2.8,4.0],off:240,day:[1,1,1],t:[[['Boxes open.'],{s:132,at:.75}],[['Gates closed.'],{s:122,at:1.95}],[['Happy','Boxing Day.'],{s:130,at:.5,p:'Enjoy the day. We have the gate.'}]]},
+'c-ny':{sh:[2.9,3.4,3.9],off:270,t:[[['23:59'],{s:190,at:.15,until:2.28,then:'00:00'}],[['Happy','New Year.'],{s:140,at:.35}],[['Still','on post.'],{s:150,at:.8,bottom:1,p:'To our clients and our officers: thank you.'}]]}}[K];
+const cut=[0];F.sh.forEach(d=>cut.push(cut.at(-1)+d));const T3=cut[3];window.DUR=T3+2.8;
+const s=document.getElementById('s');s.style.height=H+'px';s.className=B;const top=f==='9x16'?190:84;
+const ends={b:['/source/assets/b/logo.png','+256 702 634 848','biasharafinance.com',{'b-xmas':'#c32f2e','b-box':'#c32f2e','b-ny':'#c32f2e'}[K]],c:['/source/assets/c/caretaker-logo-stacked-dark.webp','+256 772 634 848','Control room 24/7','#0a0e0b']}[B];
+s.innerHTML=`<img id="bg" style="top:${f==='9x16'?0:-F.off}px"><div id="shade" style="position:absolute;inset:0"></div>`+F.t.map(([l,o],i)=>`<div class="t ${F.day?.[i]?'day':'sh'}" data-i="${i}" style="${o.bottom?`bottom:${f==='9x16'?250:70}px`:`top:${top}px`}"><h1 style="font-size:${o.s}px">${l.map((x,j)=>`<span class="ln ${B==='c'&&j===l.length-1&&l.length>1?'gold':''}"><span>${x}</span></span>`).join('')}</h1>${o.g?`<div class="g r">${o.g}</div>`:''}${o.p?`<div class="p r">${o.p}</div>`:''}</div>`).join('')+
+`<div id="endw" style="position:absolute;inset:0;background:${ends[3]}"><div id="end">${B==='b'?`<div class="tile pop"><img src="${ends[0]}"></div>`:`<img class="stack pop" src="${ends[0]}">`}<div><div class="tel ln"><span>${ends[1]}</span></div><div class="l r">${ends[2]}</div></div></div></div><div id="edge"></div>`;
+const $=(x,r=s)=>[...r.querySelectorAll(x)],cl=x=>Math.max(0,Math.min(1,x)),out=x=>1-(1-x)**4,io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,bk=x=>x<=0?0:1+2.4*(x-1)**3+1.4*(x-1)**2;
+const show=(r,t,a)=>{$('.ln>span',r).forEach((e,i)=>e.style.transform=`translateY(${(1-out(cl((t-a-i*.11)/.65)))*128}%)`);$('.r',r).forEach((e,i)=>{const p=out(cl((t-a-.45-i*.14)/.6));e.style.opacity=p;e.style.transform=`translateY(${(1-p)*30}px)`})};
+const bg=document.getElementById('bg'),sd=document.getElementById('shade'),ew=document.getElementById('endw'),ed=document.getElementById('edge');
+window.seek=async t=>{let i=t<cut[1]?0:t<cut[2]?1:2;const n=Math.min(Math.floor((t-cut[i])*30+1e-4)+1,Math.round(F.sh[i]*30)),src=`/g/${K}-${i+1}/${String(n).padStart(4,'0')}.jpg`;if(bg.getAttribute('src')!==src&&t<T3+.35){bg.src=src;await bg.decode().catch(()=>console.log('missing',src))}
+ const low=F.t[i][1].bottom;sd.style.background=F.day?.[i]?'none':low?'linear-gradient(0deg,rgba(6,9,14,.85),rgba(6,9,14,0) 48%)':'linear-gradient(180deg,rgba(6,9,20,.5),transparent 38%)';
+ $('.t').forEach(e=>{const j=+e.dataset.i,o=F.t[j][1];e.style.display=j===i?'block':'none';if(j===i){const tt=t-cut[i];show(e,tt,o.at||.15);if(o.then)$('.ln>span',e)[0].textContent=tt>=o.until?o.then:'23:59'}});
+ const p=io(cl((t-T3+.26)/.52));ew.style.visibility=p>0?'visible':'hidden';ed.style.cssText='display:none';if(p>0&&p<1){if(B==='b'){const x=-30+p*160;ew.style.clipPath=`polygon(0 0,${x+15}% 0,${x-15}% 100%,0 100%)`;ed.style.cssText=`position:absolute;inset:0;background:#fcfbf8;clip-path:polygon(${x+15}% 0,${x+17.5}% 0,${x-12.5}% 100%,${x-15}% 100%)`}else{ew.style.clipPath=`inset(${(1-p)*100}% 0 0 0)`;ed.style.cssText=`position:absolute;left:0;right:0;top:${(1-p)*100}%;height:8px;background:#e0c68a`}}else ew.style.clipPath='none';
+ show(ew,t,T3+.3);$('.pop').forEach(e=>e.style.transform=`scale(${bk(cl((t-T3)/.55))})`)};
+await document.fonts.ready;await Promise.all([...document.images].filter(i=>i.id!=='bg').map(i=>i.decode()));await window.seek(0);window.READY=1</script>

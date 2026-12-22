@@ -1,0 +1,30 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="/source/studio.css"><style>
+#stage{background:#0a0e0b}.plate{position:absolute;inset:0;background-size:cover}.shade{position:absolute;inset:0}
+#stage.day{color:#18191c}#stage.night{color:#fff}.copy h1{text-shadow:none}.night h1{text-shadow:0 .02em .35em rgba(0,0,0,.4)}
+.c h1 .ln:last-child{color:inherit}.night.c h1 .ln:last-child{color:#e0c68a}.day.c h1 .ln:last-child{color:#6d5520}
+.sub{color:inherit!important;margin-top:calc(2.2*var(--u))}.greet{margin-top:calc(2.4*var(--u))}
+.base{margin-top:auto;display:flex;justify-content:space-between;align-items:center;color:#fff}.base .r2{text-align:right;font-weight:700;font-size:calc(3.3*var(--u));line-height:1.35;font-variant-numeric:tabular-nums}.base .r2 span{font-weight:550;font-size:calc(2.6*var(--u));display:block}
+.wide .copy{width:calc(82*var(--u))}.wide .base{gap:calc(5*var(--u));justify-content:flex-start}.wide .base .r2{text-align:left}
+.flyer .top .copy{inset:calc(8*var(--u)) calc(8.5*var(--u)) calc(4*var(--u))}.flyer .top .day .brand,.flyer .top .day.brand{color:#18191c}.flyer .low .foot b{font-size:calc(4.4*var(--u))}
+</style><div id="stage"></div><script type="module">
+import{CONTENT}from'/source/content.js';const q=new URLSearchParams(location.search),b=q.get('brand'),o=q.get('occ'),f=q.get('fmt'),k=`${b}-${o}`,C=CONTENT[b],K=C[o].f;
+const F={post:[1080,1350,'px',6.5,7,6],square:[1080,1080,'px',5.5,6.5,5.5],story:[1080,1920,'px',17,7,22],wide:[1920,1080,'px',8,8,8],a4:[216,303,'mm',8.5,8.5,8],flyer:[154,216,'mm',8,8.5,8]}[f],[W,H,un]=F,U=Math.min(W,H)/100;
+const P={ // headline, size, small line, greeting, day/night, crop y for post / square / a4 (percent)
+'b-xmas':[['Merry','Christmas.'],16,'You kept the lights on this year. Thank you.','',0,[55,60,50]],
+'b-box':[['Happy','Boxing Day.'],14.4,'Shutters down. You earned it.','',1,[36,46,30]],
+'b-ny':[['Happy','New Year.'],15.6,'What will you open this year?','',1,[36,50,30]],
+'c-xmas':[['Silent night.','Kept that way.'],11.4,'One light stays on.','Merry Christmas',0,[60,82,50]],
+'c-box':[['Boxes open.','Gates closed.'],11.6,'Enjoy the day. We have the gate.','Happy Boxing Day',1,[52,74,46]],
+'c-ny':[['00:00.','Still on post.'],11.6,'To our clients and our officers: thank you.','Happy New Year 2027',0,[62,78,50]]}[k];
+const day=P[4],s=document.getElementById('stage');s.className=`${b} ${o} ${f} ${day?'day':'night'}`;
+for(const[a,v]of Object.entries({'--w':W+un,'--h':H+un,'--u':U+un,'--pt':F[3]*U+un,'--px':F[4]*U+un,'--pb':F[5]*U+un,'--hs':P[1]*(f==='square'?.8:f==='wide'?.92:1)}))s.style.setProperty(a,v);
+const A=`/source/assets/${b}/`,plate=(kind,pos)=>`<div class="plate" style="background-image:url(/film/key/${k}-${kind}.jpg);background-position:${pos}"></div>`;
+const lock=d=>b==='b'?`<div class="brand"><div class="tile"><img src="${A}logo.png"></div><div><b>Biashara</b><i>TRADING COMPANY LIMITED</i></div></div>`:`<div class="brand"><img src="${A}caretaker-lockup-${d?'light':'dark'}.webp"></div>`;
+const ln=a=>a.map(l=>`<span class="ln"><span>${l}</span></span>`).join(''),g=P[3]?`<div class="greet">${P[3]}</div>`:'';
+if(f==='flyer'){const d=K,L=d.items||[],body=d.kind==='photo'?`<div class="fphoto" style="background-image:url(${A+d.photo});background-position:50% 22%"></div>`:d.kind==='checks'?`<ul class="checks">${L.map(i=>`<li>${i}</li>`).join('')}</ul>`:`<ul class="rows">${L.map(i=>`<li><b>${i[0]}</b><span>${i[1]}</span></li>`).join('')}</ul>`;
+s.innerHTML=`<div class="top">${plate('wide','100% 50%')}<div class="shade" style="background:${day?'linear-gradient(90deg,rgba(246,241,230,.96) 22%,rgba(246,241,230,.0) 72%)':'linear-gradient(90deg,rgba(8,10,16,.9) 20%,rgba(8,10,16,0) 68%)'}"></div><div class="copy">${lock(day)}<div class="msg"><h1>${ln(P[0])}</h1>${g}</div></div></div><div class="low"><h2>${d.h}</h2><p class="lead">${d.p}</p>${body}${d.facts?`<div class="facts">${d.facts.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>`:''}${d.small?`<p class="small">${d.small}</p>`:''}<div class="foot"><div><b>${C.contact[0]}</b>${C.phone2}<br>${C.email}<br>${C.address}</div><div class="qr"><img src="${A}qr.svg">${C.qr}</div></div></div>`}
+else{const w=f==='wide',y={post:P[5][0],square:P[5][1],a4:P[5][2],story:50}[f];
+const sh=w?(day?'linear-gradient(90deg,rgba(246,241,230,.94) 18%,rgba(246,241,230,0) 60%)':'linear-gradient(90deg,rgba(8,10,16,.88) 16%,rgba(8,10,16,0) 62%)'):`linear-gradient(0deg,rgba(8,10,14,.86) ${f==='story'?14:4}%,rgba(8,10,14,0) ${f==='story'?36:27}%)${day?'':',linear-gradient(180deg,rgba(6,9,20,.6),transparent 40%)'}`;
+s.innerHTML=plate({wide:'wide',post:'feed',square:'square'}[f]||'tall',f==='a4'?'50% 40%':'50% 50%')+`<div class="shade" style="background:${sh}"></div><div class="copy"><div><h1>${ln(P[0])}</h1>${g}<p class="sub">${P[2]}</p></div><div class="base" ${w&&day?'style="color:#18191c"':''}>${lock(w&&day)}<div class="r2">${C.contact[0]}<span>${C.contact[1]}</span></div></div></div>`}
+if(un==='mm'){const e=document.createElement('style');e.textContent=`@page{size:${W}mm ${H}mm;margin:0}`;document.head.append(e)}
+await document.fonts.ready;await new Promise(r=>{const i=new Image();i.onload=i.onerror=r;i.src=`/film/key/${k}-${f==='wide'||f==='flyer'?'wide':{post:'feed',square:'square'}[f]||'tall'}.jpg`});await Promise.all([...document.images].map(i=>i.decode()));window.READY=1</script>

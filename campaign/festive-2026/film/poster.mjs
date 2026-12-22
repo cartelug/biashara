@@ -1,0 +1,9 @@
+// node poster.mjs [filter]   stills and print PDFs from film/key/*.jpg
+import{createRequire}from'node:module';import http from'node:http';import fs from'node:fs';import path from'node:path';import{fileURLToPath}from'node:url';
+const{chromium}=createRequire(import.meta.url)('playwright');const root=path.join(path.dirname(fileURLToPath(import.meta.url)),'..'),flt=process.argv[2]||'';
+const mt={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.jpg':'image/jpeg','.png':'image/png','.webp':'image/webp','.woff2':'font/woff2'};
+const srv=http.createServer((q,r)=>{const p=path.join(root,decodeURIComponent(q.url.split('?')[0]));fs.readFile(p,(e,d)=>{r.writeHead(e?404:200,{'content-type':mt[path.extname(p)]||'text/plain'});r.end(d)})}).listen(0);
+const br=await chromium.launch(),S={post:[1080,1350],square:[1080,1080],story:[1080,1920],wide:[1920,1080],a4:[817,1146],flyer:[583,817]},jobs=[];
+for(const[b,B]of[['b','biashara'],['c','caretaker']])for(const[o,O]of[['xmas','1-christmas'],['box','2-boxing-day'],['ny','3-new-year']])for(const f in S)if(`${b}-${o}-${f}`.includes(flt))jobs.push(async()=>{const p=await br.newPage({viewport:{width:S[f][0],height:S[f][1]}});p.on('pageerror',e=>console.error(e.message));await p.goto(`http://localhost:${srv.address().port}/film/poster.html?brand=${b}&occ=${o}&fmt=${f}`);await p.waitForFunction(()=>window.READY);const n=path.join(root,B,O,`${B}-${O.slice(2)}-`);
+if(f==='a4'||f==='flyer')await p.pdf({path:n+(f==='a4'?'poster-A4-print.pdf':'flyer-A5-print.pdf'),printBackground:true,preferCSSPageSize:true});else await p.screenshot({path:n+f+'.jpg',type:'jpeg',quality:93});await p.close()});
+const run=async()=>{while(jobs.length)await jobs.shift()()};await Promise.all([run(),run(),run()]);await br.close();srv.close();
