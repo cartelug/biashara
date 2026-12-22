@@ -1,0 +1,88 @@
+{
+ "brand": {
+  "b": {"logo": "biashara", "dark": "#15100f", "band": "#c32f2e",
+   "footer": {"label": "Call or WhatsApp", "phone": "+256 702 634 848", "place": "Conrad Plaza, Plot 24/25 Entebbe Road, Kampala"},
+   "end": {"line": "Applying is free.", "label": "Call or WhatsApp", "phone": "+256 702 634 848",
+    "more": ["Conrad Plaza, Plot 24/25 Entebbe Road, Kampala", "Monday to Friday, 8:00 am to 4:00 pm", "biasharafinance.com"],
+    "small": "All loans are subject to assessment and approval."}},
+  "c": {"logo": "caretaker", "dark": "#0a0e0b", "band": "#c9a75f",
+   "footer": {"label": "Call us, day or night", "phone": "+256 772 634 848", "place": "Conrad Plaza, 2nd Floor, Kampala"},
+   "end": {"line": "Call us, day or night.", "phone": "+256 772 634 848", "phone2": "+256 780 424 498",
+    "more": ["Conrad Plaza, 2nd Floor, Kampala", "24-hour control room", "ctaker10@gmail.com"],
+    "small": "Guards, alarms, cash transport and fire safety"}}
+ },
+ "ads": {
+  "b-xmas": {"file": "biashara/1-christmas/biashara-christmas-video", "end": [20, 27.5],
+   "music": {"id": "1073", "start": 1.99, "gain": [[0, 5], [13.3, 5], [14, 0]], "fade": 3.6},
+   "scenes": [
+    {"t": [0, 4], "greet": "Merry Christmas", "sub": "from Biashara Trading Company",
+     "shots": [{"clip": "101669", "in": 2.4, "x": 0.5}]},
+    {"t": [4, 9], "big": ["Enjoy this time", "with your family."],
+     "shots": [{"clip": "101174", "in": 2.1, "pan": [[2, 0.6], [3.5, 0.59], [4.6, 0.55], [5.6, 0.55], [6.6, 0.6], [8, 0.6]], "y45": 130, "look": "kitchen"}]},
+    {"t": [9, 14], "big": ["In January,", "school fees are due."],
+     "shots": [{"clip": "101360", "in": 1.25, "x": 0.72, "look": "school"}]},
+    {"t": [14, 20], "big": ["A school fees loan", "can help."], "sub": "UGX 1 million to 50 million",
+     "shots": [{"clip": "101366", "in": 2.85, "x": 0.35, "look": "school"}, {"clip": "101367", "in": 8.66, "x": 0.6, "look": "school"}]}
+   ]},
+  "b-box": {"file": "biashara/2-boxing-day/biashara-boxing-day-video", "end": [21.5625, 29.0],
+   "music": {"id": "617", "start": 25.2975, "fade": 3.6},
+   "scenes": [
+    {"t": [0, 4.6875], "greet": "Happy Boxing Day", "sub": "from Biashara Trading Company",
+     "shots": [{"clip": "100607", "in": 1.0}]},
+    {"t": [4.6875, 10.3125], "big": ["Is your business", "short of cash?"],
+     "shots": [{"clip": "100322", "in": 1.0, "x": 0.5, "y45": 100, "look": "skin"}]},
+    {"t": [10.3125, 15], "big": ["A business loan", "can help you restock."], "cuts": [10.3125, 13.125],
+     "shots": [{"clip": "42128", "in": 0.04, "pan": [[0, 0.6], [1, 0.59], [1.5, 0.6], [2, 0.645], [2.5, 0.7], [3, 0.755], [3.5, 0.8]], "look": "sun"}, {"clip": "42128", "in": 4.65, "x": 1.0, "y45": 0, "look": "sun"}]},
+    {"t": [15, 21.5625], "big": ["2.8% interest", "per month."], "sub": "Up to 6 months to pay",
+     "shots": [{"clip": "41174", "in": 0.1, "y": 0.0, "y45": 0}]}
+   ]},
+  "b-ny": {"file": "biashara/3-new-year/biashara-new-year-video", "end": [21.18, 28.6],
+   "music": {"id": "587", "start": 29.15, "fade": 3.6},
+   "scenes": [
+    {"t": [0, 4.235], "greet": "Happy New Year 2027", "sub": "from Biashara Trading Company",
+     "shots": [{"clip": "4151", "in": 9.7, "x": 0.47}]},
+    {"t": [4.235, 8.47], "big": ["What is your plan", "this year?"],
+     "shots": [{"clip": "100700", "in": 1.0, "x": 0.5, "y45": 0, "look": "dusk"}]},
+    {"t": [8.47, 14.82], "big": ["Loans for school fees,", "business, salary and assets."],
+     "shots": [{"clip": "4527", "in": 0.2, "x": 0.5, "y45": 130, "look": "home"}, {"clip": "1817", "in": 5.7, "x": 0.8, "look": "office"}]},
+    {"t": [14.82, 21.18], "big": ["UGX 1 million", "to 50 million"], "sub": "2.8% interest per month",
+     "shots": [{"clip": "1818", "in": 0.2, "x": 0.18}]}
+   ]},
+  "c-xmas": {"file": "caretaker/1-christmas/caretaker-christmas-video", "end": [18.67, 26.2],
+   "music": {"id": "912", "start": 141.32, "gain": [[0, 5], [18.2, 5], [18.67, 0]], "fade": 3.6},
+   "scenes": [
+    {"t": [0, 4], "greet": "Merry Christmas", "sub": "from Caretaker Security Services",
+     "shots": [{"clip": "101657", "in": 1.0, "x": 0.4}]},
+    {"t": [4, 8], "big": ["Travelling for", "Christmas?"],
+     "shots": [{"clip": "100228", "in": 2.0, "x": 0.3}]},
+    {"t": [8, 13.333], "big": ["We can guard", "your home."],
+     "shots": [{"photo": "officer.jpg", "from": [0.41, 0.31, 1.22], "to": [0.41, 0.29, 1.32]}]},
+    {"t": [13.333, 18.667], "big": ["Guards on duty,", "day and night."], "sub": "24-hour control room",
+     "shots": [{"photo": "guards-radio.jpg", "from": [0.475, 0.5, 1.0], "to": [0.47, 0.46, 1.08]}]}
+   ]},
+  "c-box": {"file": "caretaker/2-boxing-day/caretaker-boxing-day-video", "end": [21, 28.5],
+   "music": {"id": "480", "start": 6.73, "gain": [[0, 8], [4.3, 8], [4.5, 0]], "fade": 3.6},
+   "scenes": [
+    {"t": [0, 4.5], "greet": "Happy Boxing Day", "sub": "from Caretaker Security Services",
+     "shots": [{"clip": "100621", "in": 0.5, "x": 0.5}]},
+    {"t": [4.5, 9], "big": ["Planning an event?"],
+     "shots": [{"clip": "4632", "in": 3.6, "zoom": 1.2, "y": 1.0, "pan": [[3.5, 0.483], [4.5, 0.39], [6, 0.448], [7, 0.495], [8, 0.54], [8.6, 0.59]], "look": "hall"}]},
+    {"t": [9, 15], "big": ["Our guards are trained", "and ready."],
+     "shots": [{"photo": "commissioning.jpg", "from": [0.43, 0.5, 1.0], "to": [0.57, 0.5, 1.0], "y45": 0}]},
+    {"t": [15, 21], "big": ["Every guard passes", "seven checks."], "sub": "Including identity, police record and health",
+     "shots": [{"photo": "two-guards.jpg", "from": [0.5, 0.36, 1.06], "to": [0.5, 0.33, 1.16]}]}
+   ]},
+  "c-ny": {"file": "caretaker/3-new-year/caretaker-new-year-video", "end": [20.8, 28.3],
+   "music": {"id": "272", "start": 9.58, "fade": 3.6},
+   "scenes": [
+    {"t": [0, 4.8], "greet": "Happy New Year 2027", "sub": "from Caretaker Security Services",
+     "shots": [{"clip": "4151", "in": 2.9, "x": 0.5}]},
+    {"t": [4.8, 9.6], "big": ["Keep your family", "and home safe."],
+     "shots": [{"clip": "4561", "in": 4.0, "x": 0.62, "y45": 110, "look": "home"}]},
+    {"t": [9.6, 14.4], "big": ["Guards and alarms."], "sub": "Cash transport and fire safety",
+     "shots": [{"photo": "officer.jpg", "from": [0.4, 0.2, 1.6], "to": [0.4, 0.185, 1.72]}]},
+    {"t": [14.4, 20.8], "big": ["Trained guards,", "day and night."], "sub": "24-hour control room",
+     "shots": [{"photo": "two-guards.jpg", "from": [0.62, 0.3, 1.3], "to": [0.62, 0.28, 1.42]}]}
+   ]}
+ }
+}

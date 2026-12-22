@@ -1,0 +1,261 @@
+{
+ "b": {
+  "logo": "biashara",
+  "foot": {
+   "label": "Call or WhatsApp",
+   "phone": "+256 702 634 848",
+   "phone2": "+256 392 960 002",
+   "qr": "Scan to WhatsApp us",
+   "place": "Conrad Plaza, Plot 24/25 Entebbe Road, Kampala"
+  },
+  "band": [
+   [
+    "Visit us",
+    "Conrad Plaza, Plot 24/25",
+    "Entebbe Road, Kampala"
+   ],
+   [
+    "Open",
+    "Monday to Friday",
+    "8:00 am to 4:00 pm"
+   ],
+   [
+    "Online",
+    "biasharafinance.com",
+    "inquiries@biasharafinance.com"
+   ]
+  ],
+  "small": "All loans are subject to assessment and approval.",
+  "line": [
+   "Monday to Friday, 8:00 am to 4:00 pm",
+   "biasharafinance.com"
+  ]
+ },
+ "c": {
+  "logo": "caretaker",
+  "foot": {
+   "label": "Call us, day or night",
+   "phone": "+256 772 634 848",
+   "phone2": "+256 780 424 498",
+   "qr": "Scan to call us",
+   "place": "Conrad Plaza, 2nd Floor, Kampala"
+  },
+  "band": [
+   [
+    "Visit us",
+    "Conrad Plaza, 2nd Floor, Kampala"
+   ],
+   [
+    "Open",
+    "24-hour control room"
+   ],
+   [
+    "Email",
+    "ctaker10@gmail.com"
+   ]
+  ],
+  "small": "",
+  "line": [
+   "24-hour control room",
+   "ctaker10@gmail.com"
+  ]
+ },
+ "posters": {
+  "b-loans": {
+   "file": "our-loans",
+   "photo": "team-three",
+   "title": [
+    "Loans for school fees,",
+    "business, salary and assets"
+   ],
+   "facts": [
+    [
+     "How much",
+     "UGX 1 million to 50 million"
+    ],
+    [
+     "Interest",
+     "2.8% per month"
+    ],
+    [
+     "Time to pay",
+     "Up to 6 months"
+    ],
+    [
+     "Applying",
+     "Free"
+    ]
+   ]
+  },
+  "b-steps": {
+   "file": "how-to-get-a-loan",
+   "photo": "team-all",
+   "title": [
+    "How to get a loan"
+   ],
+   "steps": [
+    [
+     "Ask us",
+     "Call, WhatsApp, email or visit."
+    ],
+    [
+     "We check your papers",
+     "We aim to review a full file within 4 working hours."
+    ],
+    [
+     "You see all the costs",
+     "In writing, before you sign."
+    ],
+    [
+     "You get the money",
+     "After approval and all checks."
+    ]
+   ],
+   "list": [
+    "Papers you usually need",
+    "National ID",
+    "Proof of income: payslips or business records",
+    "Recent bank or mobile-money statements",
+    "Proof of what the loan is for: an invoice, fees structure or quotation",
+    "Registration papers, for a business",
+    "If a paper is missing, come anyway. We will tell you what to bring."
+   ],
+   "short": [
+    "Call, WhatsApp or visit us",
+    "We check your papers",
+    "You see all the costs in writing",
+    "After approval, you get the money"
+   ],
+   "shortNote": "We aim to review a full file within 4 working hours.",
+   "left": "Four steps"
+  },
+  "b-cost": {
+   "file": "what-a-loan-costs",
+   "photo": "team-advisers",
+   "title": [
+    "What does a loan cost?"
+   ],
+   "head": [
+    "If you borrow",
+    "Interest each month"
+   ],
+   "facts": [
+    [
+     "UGX 1 million",
+     "UGX 28,000"
+    ],
+    [
+     "UGX 5 million",
+     "UGX 140,000"
+    ],
+    [
+     "UGX 10 million",
+     "UGX 280,000"
+    ],
+    [
+     "UGX 50 million",
+     "UGX 1,400,000"
+    ]
+   ],
+   "note": "Interest is 2.8% per month on the approved amount. Any other fee is shown to you in writing before you sign."
+  },
+  "c-services": {
+   "file": "our-services",
+   "photo": "officer",
+   "title": [
+    "Guards on duty,",
+    "day and night"
+   ],
+   "facts": [
+    [
+     "Guards",
+     "Armed or unarmed"
+    ],
+    [
+     "Alarms",
+     "With a response team"
+    ],
+    [
+     "Cash",
+     "Transport, vaults and tellers"
+    ],
+    [
+     "Fire safety",
+     "Equipment and servicing"
+    ],
+    [
+     "Cameras",
+     "CCTV and access control"
+    ]
+   ]
+  },
+  "c-checks": {
+   "file": "seven-checks",
+   "photo": "guard-class",
+   "title": [
+    "Every guard passes",
+    "seven checks"
+   ],
+   "checks": [
+    [
+     "Identity",
+     "We confirm who they are"
+    ],
+    [
+     "Police record",
+     "Police and CID check (Interpol)"
+    ],
+    [
+     "Local council",
+     "The council confirms them"
+    ],
+    [
+     "Home",
+     "We confirm where they live"
+    ],
+    [
+     "Exams",
+     "Written and spoken"
+    ],
+    [
+     "Qualifications",
+     "We confirm their papers"
+    ],
+    [
+     "Health",
+     "Fitness and health test"
+    ]
+   ]
+  },
+  "c-watch": {
+   "file": "how-we-watch",
+   "photo": "guards-radio",
+   "title": [
+    "We check on our guards",
+    "every hour"
+   ],
+   "facts": [
+    [
+     "Every hour",
+     "Radio check"
+    ],
+    [
+     "On the road",
+     "Supervisors visit our sites"
+    ],
+    [
+     "Any time",
+     "Spot checks by managers"
+    ],
+    [
+     "24 hours",
+     "Control room is open"
+    ],
+    [
+     "Emergency",
+     "Response team is on standby"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,48 @@
+<!doctype html><meta charset="utf8"><title>Posters</title><style>
+@font-face{font-family:Archivo;src:url(../../source/assets/fonts/archivo-wght.woff2);font-weight:100 900}
+@font-face{font-family:Saira;src:url(../../source/assets/fonts/saira-latin-standard-normal.woff2);font-weight:100 900;font-stretch:50% 125%}
+@page{size:216mm 303mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#p{position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Archivo;font-weight:460;line-height:1.3;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--ink)}
+.b{--bg:#fff;--ink:#1b1716;--mut:#62585a;--ac:#c32f2e;--line:#e2d9d6;--band:#c32f2e;--on:#fff}
+.c{--bg:#0a0e0b;--ink:#fff;--mut:rgba(255,255,255,.76);--ac:#d2b26c;--line:rgba(210,178,108,.32);--band:#c9a75f;--on:#15120b}
+/* one set of sizes for each shape */
+.a4{width:216mm;height:303mm;--m:72px;--h:46px;--l:18px;--v:24px;--r:12.5px;--s:14.5px;--ph:36px;--lg:104px;--hair:1px;--g:26px}
+.post{width:1080px;height:1350px;--m:84px;--h:64px;--l:32px;--v:40px;--r:13px;--s:29px;--ph:50px;--lg:150px;--hair:2px;--g:28px}
+.story{width:1080px;height:1920px;--m:84px;--h:70px;--l:34px;--v:43px;--r:20px;--s:31px;--ph:53px;--lg:164px;--hair:2px;--g:38px;--top:112px}
+.photo{position:relative;flex:1 1 0;min-height:0;overflow:hidden;background:var(--band)}.photo img{position:absolute;left:0;top:var(--top,0px);width:100%;height:calc(100% - var(--top,0px));object-fit:cover;object-position:var(--pos,50% 0)}
+.c .photo{background:var(--bg);margin-bottom:var(--over,-70px)}.c .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,11,0) 52%,rgba(10,14,11,.62) 78%,#0a0e0b 99%)}.c.story .photo::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:290px;background:linear-gradient(180deg,#0a0e0b 38%,rgba(10,14,11,0))}
+.txt{position:relative;padding:var(--g) var(--m) 0}
+h1{font-size:var(--h);font-weight:600;line-height:1.14;letter-spacing:-.012em}.c h1{font-family:Saira;letter-spacing:0;line-height:1.16}
+.t{margin-top:calc(var(--g)*.8);border-bottom:var(--hair) solid var(--line)}
+.r{display:flex;align-items:baseline;border-top:var(--hair) solid var(--line);padding:var(--r) 0}
+.r .l{flex:none;width:33%;font-size:var(--l);color:var(--mut)}.c .r .l{color:var(--ac)}.r b{font-size:var(--v);font-weight:610;line-height:1.18}
+.r.h{padding:0 0 calc(var(--r)*.7);border-top:0}.r.h .l,.r.h b{font-size:var(--l);font-weight:460;color:var(--mut)}.half .r .l{width:46%;color:var(--ink);font-size:var(--v)}.half .r.h .l{font-size:var(--l);color:var(--mut)}
+.half .r:not(.h) b{color:var(--ac)}
+.n i{flex:none;font-style:normal;font-weight:650;color:var(--ac);font-size:var(--v);width:calc(var(--v)*1.7);line-height:1.18}.n b{display:block}.n span{display:block;font-size:var(--l);color:var(--mut);line-height:1.32;margin-top:.12em}
+.k{padding:calc(var(--r)*.72) 0}.k b{flex:none;width:37%;font-size:calc(var(--v)*.9)}.k i{font-size:calc(var(--v)*.9)}.k span{margin:0}
+.note{font-size:var(--l);color:var(--mut);margin-top:calc(var(--g)*.6);line-height:1.38}
+.foot{display:flex;align-items:center;gap:calc(var(--lg)*.24);padding:var(--g) var(--m)}.foot img.lo{height:var(--lg);display:block}
+.foot .w span{display:block;font-size:var(--l);color:var(--mut)}.foot .w b{display:block;font-size:var(--ph);font-weight:650;line-height:1.16;color:var(--ac);white-space:nowrap}
+.c .foot .w b{color:var(--ink)}
+.qr{margin-left:auto;text-align:center;font-size:var(--s);color:var(--mut)}.qr img{display:block;width:92px;height:92px;margin:0 auto 5px;image-rendering:pixelated}.c .qr img{background:#fff;padding:6px;width:98px;height:98px}
+.band{background:var(--band);color:var(--on);padding:calc(var(--g)*.72) var(--m);font-size:var(--s);font-weight:510;line-height:1.42}
+.a4 .band{display:grid;grid-template-columns:1.18fr 1fr 1.12fr;column-gap:24px;padding:18px var(--m) 28px}.a4 .band span{display:block;opacity:.86;font-weight:460}.a4 .band small{grid-column:1/4;margin-top:9px;font-size:13px;font-weight:460}.band small{display:block;font-size:.88em;font-weight:460;opacity:.94;margin-top:.25em}
+.post .band,.story .band{display:flex;flex-wrap:wrap;justify-content:space-between}.band small{flex:0 0 100%}.post .band{padding:20px var(--m) 22px}.story .band{padding:32px var(--m) 226px}.foot .w em{display:block;font-style:normal;font-size:var(--s);line-height:1.35;margin-top:.15em;color:var(--mut)}
+.one i,.one b{font-size:var(--v)}.one .r{padding:calc(var(--r)*1.15) 0}
+.two{display:grid;grid-template-columns:1.12fr 1fr;column-gap:44px}.two h2{font-size:var(--l);font-weight:460;color:var(--mut);padding:0 0 8px;margin-top:calc(var(--g)*.8);line-height:1.3}.two ul{list-style:none}.two li{font-size:17.5px;font-weight:560;line-height:1.3;border-top:var(--hair) solid var(--line);padding:9.5px 0}.two .t{margin-top:0}.two li:last-child{font-weight:460;color:var(--mut);font-size:16px}
+</style><div id="p"></div><script type="module">
+const q=new URLSearchParams(location.search),k=q.get('k'),f=q.get('f'),D=await(await fetch('posters.json')).json(),P=D.posters[k],B=D[k[0]],e=s=>s.replace(/(\d) working/,'$1\u00a0working').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const p=document.getElementById('p');p.className=`${k[0]} ${f} ${k}`;const a4=f==='a4',F=B.foot;
+const row=r=>`<div class="r"><span class="l">${e(r[0])}</span><b>${e(r[1])}</b></div>`;let t='';
+if(P.facts)t=`<div class="t ${P.head?'half':''}">${P.head?`<div class="r h"><span class="l">${e(P.head[0])}</span><b>${e(P.head[1])}</b></div>`:''}${P.facts.map(row).join('')}</div>`;
+if(P.steps&&f==='post')t=`<div class="t one">${P.short.map((s,i)=>`<div class="r n"><i>${i+1}</i><b>${e(s)}</b></div>`).join('')}</div><p class="note">${e(P.shortNote)}</p>`;
+else if(P.steps)t=`<div class="t">${P.steps.map((s,i)=>`<div class="r n"><i>${i+1}</i><div><b>${e(s[0])}</b><span>${e(s[1])}</span></div></div>`).join('')}</div>`;
+if(P.checks)t=`<div class="t">${P.checks.map((s,i)=>`<div class="r n k"><i>${i+1}</i><b>${e(s[0])}</b><span>${e(s[1])}</span></div>`).join('')}</div>`;
+if(P.list&&a4)t=`<div class="two"><div><h2>${e(P.left)}</h2>${t}</div><div><h2>${e(P.list[0])}</h2><ul>${P.list.slice(1).map(x=>`<li>${e(x)}</li>`).join('')}</ul></div></div>`;
+if(P.note)t+=`<p class="note">${e(P.note)}</p>`;
+p.innerHTML=`<div class="photo"><img src="photos/${q.get('ph')||P.photo}.jpg" style="${P.pos?`--pos:${P.pos}`:''}"></div><div class="txt"><h1>${P.title.map(e).join('<br>')}</h1>${t}</div>
+<div class="foot"><img class="lo" src="logo/${B.logo}-on-${k[0]==='b'?'light':'dark'}.png"><div class="w"><span>${e(F.label)}</span><b>${e(F.phone)}</b>${a4?`<span>or ${e(F.phone2)}</span>`:`<em>${e(F.place)}</em>`}</div>${a4?`<div class="qr"><img src="../../source/assets/${k[0]}/qr.svg">${e(F.qr)}</div>`:''}</div>
+<div class="band">${a4?B.band.map(x=>`<div><span>${e(x[0])}</span>${x.slice(1).map(e).join('<br>')}</div>`).join(''):B.line.map(x=>`<div>${e(x)}</div>`).join('')}${B.small?`<small>${e(B.small)}</small>`:''}</div>`;
+await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));window.READY=1;
+</script>
